@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AirVault ☁ | Secure Cloud Drive</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://cdn-icons-png.flaticon.com/512/1162/1162459.png" alt="logo">
+      <h1>AirVault</h1>
+    </div>
+    <p class="tagline">Your Personal Cloud Storage & Sharing Platform</p>
+  </header>
+
+  <main>
+    <div class="upload-card">
+      <h2>Upload Your Files</h2>
+      <input type="file" id="fileInput">
+      <button onclick="uploadFile()">Upload</button>
+      <div id="progressBar" class="progress"><div id="progress" class="bar"></div></div>
+    </div>
+
+    <div class="file-list">
+      <h2>📂 Uploaded Files</h2>
+      <ul id="fileList"></ul>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 AirVault | Designed by Akhilesh A. Wankar</p>
+  </footer>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-storage.js"></script>
+
+  <!-- Your scripts -->
+  <script src="firebase.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
